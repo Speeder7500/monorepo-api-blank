@@ -7,6 +7,7 @@ const products: Product[] = [
     { id: "p1", name: "Café en grains 1 kg", priceCents: 1890 },
     { id: "p2", name: "Thé vert 100 g", priceCents: 650 },
     { id: "p3", name: "Chocolat noir 200 g", priceCents: 349 },
+    {id: "p4", name: "Chocolat blanc 1kg", priceCents: 3599}
 ];
 
 const app = new Hono();

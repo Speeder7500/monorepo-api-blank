@@ -1,12 +1,20 @@
 {
     "name": "@monorepo/shared",
-    "private": "true",
+    "private": true,
     "type": "module",
     "exports": {
-        "./product": "./src/product.ts",
-        "./price": "./src/price.ts"
+        "./product": {
+            "types": "./src/product.ts",
+            "default": "./dist/product.js"
+        },
+        "./price": {
+            "types": "./src/price.ts",
+            "default": "./dist/price.js"
+        }
     },
     "scripts": {
+        "dev": "bun build src/product.ts src/price.ts --outdir dist --target node --watch",
+        "build": "bun build src/product.ts src/price.ts --outdir dist --target node",
         "typecheck": "bun check",
         "test": "bun test"
     }
