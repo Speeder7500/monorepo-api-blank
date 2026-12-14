@@ -1,0 +1,13 @@
+{
+    "name": "@monorepo/shared",
+    "private": "true",
+    "type": "module",
+    "exports": {
+        "./product": "./src/product.ts",
+        "./price": "./src/price.ts"
+    },
+    "scripts": {
+        "typecheck": "bun check",
+        "test": "bun test"
+    }
+}
