@@ -6,7 +6,8 @@
         "dev": "bun --watch src/index.ts",
         "build": "bun build src/index.ts --outdir dist --target bun",
         "start": "bun dist/index.ts",
-        "typecheck": "bun check"
+        "typecheck": "bun check",
+        "lint": "oxlint"
     },
     "dependencies": {
         "@monorepo/shared": "workspace:*",

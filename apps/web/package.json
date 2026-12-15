@@ -5,7 +5,8 @@
     "scripts": {
         "dev": "bun --port 3000 index.html",
         "build": "rm -rf dist && bun build index.html --outdir dist",
-        "typecheck": "bun check"
+        "typecheck": "bun check",
+        "lint": "oxlint"
     },
     "dependencies": {
         "@monorepo/shared": "workspace:*",

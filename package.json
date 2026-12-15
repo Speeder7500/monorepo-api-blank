@@ -8,10 +8,12 @@
         "dev": "turbo run dev",
         "build": "turbo run build",
         "typecheck": "turbo run typecheck",
-        "test": "turbo run test"
+        "test": "turbo run test",
+        "lint": "turbo run lint"
     },
     "devDependencies": {
         "@types/bun": "1.4.5",
+        "oxlint": "^1.98.0",
         "turbo": "2.11.14",
         "typescript": "7.0.2"
     }
