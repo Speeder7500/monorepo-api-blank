@@ -3,14 +3,6 @@
     "private": true,
     "type": "module",
     "exports": {
-        "./product": {
-            "types": "./src/product.ts",
-            "default": "./dist/product.js"
-        },
-        "./price": {
-            "types": "./src/price.ts",
-            "default": "./dist/price.js"
-        }
     },
     "scripts": {
         "dev": "bun build src/product.ts src/price.ts --outdir dist --target node --watch",
